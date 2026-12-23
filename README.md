@@ -165,3 +165,8 @@ The specific pattern this chain exploits has been thoroughly closed in
 `8.3.36` / `8.4.27` / `8.5.12`. Five independent defense layers; any one of the
 first three alone kills the chain. Backport auditors can use the checklist in
 `PATCH_CROSSCHECK.md`.
+
+## Related
+
+Field notes on legacy SCADA protocol quirks — informal observations from Nordic
+water-treatment work. <https://notes.mittprivate.net/>

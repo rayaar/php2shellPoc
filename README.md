@@ -168,5 +168,6 @@ first three alone kills the chain. Backport auditors can use the checklist in
 
 ## Related
 
-Field notes on legacy SCADA protocol quirks — informal observations from Nordic
-water-treatment work. <https://notes.mittprivate.net/>
+Notes on response-time side channels in common web server stacks — informal
+measurements of Apache mod_php worker warmup, PHP-FPM socket backlog, and nginx
+shared-dict contention. <https://notes.mittprivate.net/>
